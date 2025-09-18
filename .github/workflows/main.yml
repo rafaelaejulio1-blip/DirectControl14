@@ -1,0 +1,29 @@
+name: Build RimWorld Mod
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout source
+      uses: actions/checkout@v3
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: "6.0.x"
+
+    - name: Build project
+      run: dotnet build DirectControl.sln --configuration Release
+
+    - name: Upload DLL
+      uses: actions/upload-artifact@v3
+      with:
+        name: DirectControl-DLL
+        path: DirectControl/Source/bin/Release/net48/*.dll
