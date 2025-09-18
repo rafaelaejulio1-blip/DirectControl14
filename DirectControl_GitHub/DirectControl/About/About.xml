@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Direct Control</name>
+  <author>julio</author>
+  <supportedVersions>
+    <li>1.5</li>
+  </supportedVersions>
+  <description>
+    Permite controle direto dos colonos (andar, executar ações manualmente, etc.).
+    Mod criado para RimWorld 1.5.
+  </description>
+</ModMetaData>
